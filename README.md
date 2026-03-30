@@ -1,0 +1,2 @@
+# Niramaya
+Hospital Management Application
